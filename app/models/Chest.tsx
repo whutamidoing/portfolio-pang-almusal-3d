@@ -81,7 +81,7 @@ export default function Chest(props: any) {
   useEffect(() => {
     const outline1 = clonedScene.getObjectByName("ChestOut") as THREE.Mesh;
     const outline2 = clonedScene.getObjectByName("ChestTopOut") as THREE.Mesh;
-    if (hovered) {
+    if (hovered && props.location.type == "chest") {
       playOpen();
 
       setOpacity(outline1, 1);
